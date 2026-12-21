@@ -2,7 +2,7 @@
 
 一期轻量网页抓取库：基于出站 `创建访问` 对象实现，不依赖进程、终端或 WebSocket。
 
-- 版本：1.0.0
+- 版本：1.0.1
 - 地址：`github.com/cjxpj/nebula-crawler`
 
 ## 引入
